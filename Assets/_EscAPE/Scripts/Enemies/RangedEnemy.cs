@@ -10,6 +10,7 @@ public class RangedEnemy : AFuzzyEnemy
     {
         base.Start();
         alive = true;
+        myGun.OnGrabbed();
         StartCoroutine(BehaviourEvaluationRoutine());
     }
 
@@ -122,6 +123,8 @@ public class RangedEnemy : AFuzzyEnemy
         alive = false;
         AudioManager.instance.PlaySound(deathSound);
         StopAllCoroutines();
+        myGun.transform.SetParent(null);
+        myGun.OnReleased();
         Object.Destroy(this.gameObject);
     }
 

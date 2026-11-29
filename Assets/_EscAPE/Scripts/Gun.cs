@@ -4,6 +4,7 @@ using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
 public class Gun : InteractableObject
 {
+    [SerializeField] bool isAutomatic = false;
     [SerializeField] private float shootCooldown;
     private float lastShotTime = 0f;
 
