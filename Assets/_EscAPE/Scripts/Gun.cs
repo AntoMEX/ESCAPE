@@ -1,4 +1,5 @@
 using TMPro;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
 
@@ -11,6 +12,9 @@ public class Gun : InteractableObject
     [SerializeField] private int ammo;
     [SerializeField] private TMP_Text ammoText;
     [SerializeField] private GameObject ammoDisplay;
+
+    [SerializeField] private LineRenderer tracer;
+    [SerializeField] private float tracerDuration = 0.5f;
 
     [SerializeField] private Transform muzzle;
     [SerializeField] private float range;
@@ -25,6 +29,7 @@ public class Gun : InteractableObject
     private void Start()
     {
         ammoDisplay.SetActive(false);
+        tracer.enabled = false;
         UpdateAmmoUI();
     }
 
@@ -47,11 +52,17 @@ public class Gun : InteractableObject
             lastShotTime = Time.time;
             //Disparar
             Debug.Log("Pew Pew");
-            AudioManager.instance.PlaySound(shotSound);
+            //AudioManager.instance.PlaySound(shotSound);
+
+            StartCoroutine(ShowTracer(muzzle.position, muzzle.position + muzzle.forward * range));
+
             if (Physics.Raycast(muzzle.position, muzzle.forward, out RaycastHit hit, range))
             {
                 Debug.Log("Hit: " + hit.collider.name);
-                if(hit.collider.TryGetComponent(out HealthComponent healthComp))
+
+                //StartCoroutine(ShowTracer(muzzle.position, hit.point));
+
+                if (hit.collider.TryGetComponent(out HealthComponent healthComp))
                 {
                     healthComp.RecibeDamage(dmg);
                 }
@@ -85,6 +96,20 @@ public class Gun : InteractableObject
             Gizmos.color = Color.blue;
             Gizmos.DrawWireSphere(muzzle.position, pointRad);
         }
+    }
+
+    private IEnumerator ShowTracer(Vector3 start, Vector3 end)
+    {
+        Debug.Log("Trazado");
+
+        tracer.enabled = true;
+
+        tracer.SetPosition(0, start);
+        tracer.SetPosition(1, end);
+
+        yield return new WaitForSeconds(tracerDuration);
+
+        tracer.enabled = false;
     }
 
 }
