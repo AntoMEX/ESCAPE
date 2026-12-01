@@ -30,7 +30,7 @@ public class Gun : InteractableObject
     {
         ammoDisplay.SetActive(false);
         tracer.enabled = false;
-        UpdateAmmoUI();
+        UpdateAmmoUI();        
     }
 
     private void UpdateAmmoUI()
@@ -113,4 +113,3 @@ public class Gun : InteractableObject
     }
 
 }
-

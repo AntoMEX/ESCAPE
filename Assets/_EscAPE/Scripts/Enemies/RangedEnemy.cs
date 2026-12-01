@@ -11,6 +11,9 @@ public class RangedEnemy : AFuzzyEnemy
         base.Start();
         alive = true;
         myGun.OnGrabbed();
+        myGun.GetComponent<Rigidbody>().collisionDetectionMode = CollisionDetectionMode.Discrete;
+        myGun.GetComponent<Rigidbody>().isKinematic = true;
+        myGun.GetComponent<Rigidbody>().useGravity = false;
         StartCoroutine(BehaviourEvaluationRoutine());
     }
 
@@ -124,7 +127,10 @@ public class RangedEnemy : AFuzzyEnemy
         AudioManager.instance.PlaySound(deathSound);
         StopAllCoroutines();
         myGun.transform.SetParent(null);
+        myGun.GetComponent<Rigidbody>().useGravity = true;
+        myGun.GetComponent<Rigidbody>().isKinematic = false;
         myGun.OnReleased();
+        myGun = null;
         Object.Destroy(this.gameObject);
     }
 
