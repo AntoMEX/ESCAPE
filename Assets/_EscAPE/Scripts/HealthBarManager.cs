@@ -11,7 +11,7 @@ public class HealthBarManager : MonoBehaviour
     
     Tween fadeTween;
 
-    const float INITIAL = 0f, 
+    const float INITIAL = 0.3f, 
         MAXIMUM = 1f;
     
     float starting = 0f,
@@ -51,7 +51,7 @@ public class HealthBarManager : MonoBehaviour
 
         float duration = (playerHealth.CURHP / playerHealth.MAXHP) * healFadeMultiplier;
 
-        fadeTween = DOTween.To(() => vignette.weight, x => vignette.weight = x, INITIAL, duration);
+        fadeTween = DOTween.To(() => vignette.weight, x => vignette.weight = x, 0, duration);
 
     }
 }
