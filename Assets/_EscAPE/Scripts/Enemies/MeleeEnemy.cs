@@ -39,7 +39,7 @@ public class MeleeEnemy : AEnemy
     {
         if (goal == null)
         {
-            goal = PointsBoard.Instance.ProvideRandomPoint();
+            goal = pointsBoard.ProvideRandomPoint();
             agent.SetDestination(goal.myTransform.position);
             agent.speed = patrolSpeed;
         }
@@ -47,7 +47,7 @@ public class MeleeEnemy : AEnemy
         {
             if (!agent.pathPending && agent.remainingDistance < 1.5f)
             {
-                PointsBoard.Instance.UnBannPoint(goal);
+                pointsBoard.UnBannPoint(goal);
                 goal = null;
             }
         }
@@ -66,7 +66,7 @@ public class MeleeEnemy : AEnemy
         {
             if (!agent.pathPending && agent.remainingDistance < 1.5f)
             {
-                PointsBoard.Instance.UnBannPoint(goal);
+                pointsBoard.UnBannPoint(goal);
                 goal = null;
             }
         }
@@ -100,12 +100,13 @@ public class MeleeEnemy : AEnemy
     }
     public override void OnRecibeDamage()
     {
-        Debug.Log("Auch");
+        AudioManager.instance.PlaySound(hurtSound);
     }
     public override void OnDeath()
     {
         alive = false;
-        if(attackCooldownRoutine != null) 
+        AudioManager.instance.PlaySound(deathSound);
+        if (attackCooldownRoutine != null) 
             StopCoroutine(attackCooldownRoutine);
         Object.Destroy(this.gameObject);
     }

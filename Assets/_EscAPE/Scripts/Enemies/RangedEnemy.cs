@@ -67,7 +67,7 @@ public class RangedEnemy : AFuzzyEnemy
         {
             if (!agent.pathPending && agent.remainingDistance < 1.5f)
             {
-                PointsBoard.Instance.UnBannPoint(goal);
+                pointsBoard.UnBannPoint(goal);
                 goal = null;
             }
         }
@@ -85,7 +85,7 @@ public class RangedEnemy : AFuzzyEnemy
         {
             if (!agent.pathPending && agent.remainingDistance < 1.5f)
             {
-                PointsBoard.Instance.UnBannPoint(goal);
+                pointsBoard.UnBannPoint(goal);
                 goal = null;
             }
         }
@@ -103,7 +103,7 @@ public class RangedEnemy : AFuzzyEnemy
         attacking = false;
         if (goal == null)
         {
-            goal = PointsBoard.Instance.ProvideRandomPoint();
+            goal = pointsBoard.ProvideRandomPoint();
             agent.SetDestination(goal.myTransform.position);
             agent.speed = patrolSpeed;
         }
@@ -111,7 +111,7 @@ public class RangedEnemy : AFuzzyEnemy
         {
             if (!agent.pathPending && agent.remainingDistance < 1.5f)
             {
-                PointsBoard.Instance.UnBannPoint(goal);
+                pointsBoard.UnBannPoint(goal);
                 goal = null;
             }
         }

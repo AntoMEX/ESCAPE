@@ -9,6 +9,7 @@ public abstract class AEnemy : MonoBehaviour
     [SerializeField] protected HealthComponent healthComp;
     public TacticBehaviour tacticBehaviour;
     [SerializeField] Animator animator;
+    [SerializeField] protected PointsBoard pointsBoard;
 
     [Header("Values")]
     [SerializeField] protected float patrolSpeed = 2.5f;

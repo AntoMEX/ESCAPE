@@ -14,8 +14,7 @@ public class HealthBarManager : MonoBehaviour
     const float INITIAL = 0.3f, 
         MAXIMUM = 1f;
     
-    float starting = 0f,
-        final = 0f;
+    float final = 0f;
 
     private void Start()
     {

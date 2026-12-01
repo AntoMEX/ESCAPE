@@ -134,6 +134,26 @@ PrefabInstance:
       propertyPath: 'm_Materials.Array.data[2]'
       value: 
       objectReference: {fileID: 2100000, guid: 1060d9b9829bd934aaf7eb622ace3c41, type: 2}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: dmg
+      value: 50
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: shotSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 06311615f3197a141a46e1cb118c0e00, type: 3}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: debuggActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: shootCooldown
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 3335807418826207380, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 

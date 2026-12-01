@@ -8,7 +8,6 @@ public class Point : MonoBehaviour
     public Transform player;
     public Transform myTransform;
     public float detectionRange = 50f;
-    [SerializeField] Collider trigger;
 
     private void Awake()
     {

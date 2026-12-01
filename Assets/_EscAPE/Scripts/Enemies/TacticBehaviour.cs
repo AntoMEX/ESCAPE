@@ -9,6 +9,7 @@ public enum EnemyState
 public class TacticBehaviour : MonoBehaviour
 {
     public Transform player;
+    [SerializeField] protected PointsBoard pointsBoard;
 
     [Header("Pesos")]
     public float weightPlayerDistance = 1f; //Importancia de la distancia del jugador al punto
@@ -58,9 +59,9 @@ public class TacticBehaviour : MonoBehaviour
         Point bestPoint = null;
         float bestScore = -Mathf.Infinity;
 
-        foreach (Point point in PointsBoard.Instance.pointArray)
+        foreach (Point point in pointsBoard.pointArray)
         {
-            if (PointsBoard.Instance.IsPointBanned(point))
+            if (pointsBoard.IsPointBanned(point))
                 continue;
             float score = EvaluatePoint(point, state);
             if (score > bestScore)
@@ -70,7 +71,7 @@ public class TacticBehaviour : MonoBehaviour
             }
         }
 
-        PointsBoard.Instance.BannPoint(bestPoint);
+        pointsBoard.BannPoint(bestPoint);
         return bestPoint;
     }
 }

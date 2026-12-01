@@ -52,7 +52,7 @@ public class Gun : InteractableObject
             lastShotTime = Time.time;
             //Disparar
             Debug.Log("Pew Pew");
-            //AudioManager.instance.PlaySound(shotSound);
+            AudioManager.instance.PlaySound(shotSound);
 
             StartCoroutine(ShowTracer(muzzle.position, muzzle.position + muzzle.forward * range));
 

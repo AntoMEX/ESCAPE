@@ -3,14 +3,14 @@ using UnityEngine;
 
 public class PointsBoard : MonoBehaviour
 {
-    public static PointsBoard Instance { private set; get; }
+    //public static PointsBoard Instance { private set; get; }
     public Point[] pointArray;
     public List<Point> bannedPoints;
-    private void Awake()
-    {
-        if (Instance == null) Instance = this;
-        else Object.Destroy(this);
-    }
+    //private void Awake()
+    //{
+    //    if (Instance == null) Instance = this;
+    //    else Object.Destroy(this);
+    //}
     public Point ProvideRandomPoint()
     {
         int randIndex = Random.Range(0, pointArray.Length - 1);
