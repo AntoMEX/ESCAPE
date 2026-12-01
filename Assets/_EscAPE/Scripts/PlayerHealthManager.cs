@@ -11,6 +11,8 @@ public class PlayerHealthManager : HealthComponent
     [SerializeField] private float timeToStartHeal = 2.5f;
     [SerializeField] private float timeBetweenHeals = 0.15f;
     [SerializeField] private int healAmount = 10;
+    [SerializeField] AudioClip hurtSound;
+    //[SerializeField] AudioClip veryHurtSound;
 
     bool healRutineActive = false;
     Coroutine healRutine;
@@ -20,9 +22,14 @@ public class PlayerHealthManager : HealthComponent
     {
         base.Start();
         OnRecibeDamage.AddListener(RestartHealing);
+        OnRecibeDamage.AddListener(PlayHurtSound);
         if (DEBUG_LIFE) OnRecibeDamage.AddListener(DamageDebug);
     }
 
+    private void PlayHurtSound()
+    {
+        AudioManager.instance.PlaySound(hurtSound);
+    }
     private void Update()
     {
         if (DEBUG_LIFE)

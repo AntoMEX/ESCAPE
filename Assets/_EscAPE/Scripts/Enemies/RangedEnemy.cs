@@ -96,7 +96,7 @@ public class RangedEnemy : AFuzzyEnemy
         shootDir.y *= Random.Range(-badAquracymultiplyer, badAquracymultiplyer);
         shootDir.z *= Random.Range(-badAquracymultiplyer, badAquracymultiplyer);
 
-        myGun.DoAction();
+        myGun.Shoot();
     }
     override public void Patrol()
     {
@@ -141,6 +141,16 @@ public class RangedEnemy : AFuzzyEnemy
             EvaluateBehaviour();
             float randDelay = 3f + Random.Range(0f, 2f); //de 3 a 5 segundos
             yield return new WaitForSeconds(randDelay);
+        }
+    }
+
+    private void OnDrawGizmos()
+    {
+        if (debugActive)
+        {
+            //Detection
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireSphere(transform.position, 10f);
         }
     }
 }

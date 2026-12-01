@@ -29,7 +29,7 @@ public class TacticBehaviour : MonoBehaviour
         coverScore = point.visibleForPlayer ? coverScore * 0.8f : coverScore * 1.2f;
 
         float aggroScore = point.aggroValue; //0 = no aggro, 1 = muy aggro
-        aggroScore = point.visibleForPlayer ? aggroScore * 1.2f : aggroScore * 0.8f;
+        aggroScore = point.visibleForPlayer ? aggroScore * 2f : aggroScore * 0.8f;
 
         switch (state) //En base al estado, se le da todavía mas o menos pesos a ciertos valores.
         {

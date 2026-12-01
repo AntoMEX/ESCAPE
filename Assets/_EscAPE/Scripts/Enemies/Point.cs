@@ -35,13 +35,5 @@ public class Point : MonoBehaviour
         else
             visibleForPlayer = false;
     }
-
-    private void OnDrawGizmos()
-    {
-        if (player == null) return;
-
-        Gizmos.color = Color.yellow;
-        Gizmos.DrawWireSphere(transform.position, 1);
-    }
 }
 //Script original hecho por Diego Jiménez Cruzado, para el proyecto final de Inteligencia Artifical Avanzada

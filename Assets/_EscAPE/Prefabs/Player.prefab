@@ -18624,9 +18624,10 @@ MonoBehaviour:
   OnStartHealing:
     m_PersistentCalls:
       m_Calls: []
-  timeToStartHeal: 2.5
-  timeBetweenHeals: 0.15
+  timeToStartHeal: 6
+  timeBetweenHeals: 0.5
   healAmount: 10
+  hurtSound: {fileID: 0}
 --- !u!114 &772783406535413602
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18641,7 +18642,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerHealth: {fileID: 6373813741705349967}
   lossFadeDuration: 0.4
-  healFadeMultiplier: 5
+  healFadeMultiplier: 8
   vignette: {fileID: 0}
 --- !u!1 &6223252278946669254
 GameObject:

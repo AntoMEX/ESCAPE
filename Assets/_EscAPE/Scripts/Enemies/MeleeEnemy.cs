@@ -13,14 +13,15 @@ public class MeleeEnemy : AEnemy
     [SerializeField] float lowHealthVal;
 
     private Coroutine attackCooldownRoutine;
-
+    [SerializeField] Transform attackPivot;
+    [SerializeField] AudioClip attackSound;
     private void Update()
     {
         if (!PlayerInDetectRange())
             Patrol();
-        else if (IsLowHealth() && PlayerInChaseRange())
+        else if (IsLowHealth() || PlayerInChaseRange())
             Chase();
-        else if (!IsLowHealth())
+        else
             Stalk();
     }
     bool IsLowHealth()
@@ -37,6 +38,7 @@ public class MeleeEnemy : AEnemy
     }
     public override void Patrol()
     {
+        Debug.Log("Patrolling");
         if (goal == null)
         {
             goal = pointsBoard.ProvideRandomPoint();
@@ -54,6 +56,8 @@ public class MeleeEnemy : AEnemy
     }
     public override void Stalk()
     {
+        Debug.Log("Stalking");
+
         transform.LookAt(player.position);
         if (goal == null)
         {
@@ -73,6 +77,8 @@ public class MeleeEnemy : AEnemy
     }
     public void Chase()
     {
+        Debug.Log("Chasing");
+
         transform.LookAt(player.position);
 
         agent.SetDestination(player.position);
@@ -83,18 +89,20 @@ public class MeleeEnemy : AEnemy
     }
     public override void Attack()
     {
+        Debug.Log("Attacking");
+
         //cosas de atacar
-        Debug.Log("Ataque");
-        RaycastHit hit;
-        if (Physics.Raycast(transform.position, Vector3.Normalize(player.position - transform.position), out hit, attackRange))
-        {
-            HealthComponent hpcomp = hit.collider.GetComponent<HealthComponent>();
+        Collider[] colls = Physics.OverlapSphere(attackPivot.position, 0.5f, LayerMask.NameToLayer("Player"));
+        foreach (Collider coll in colls) {
+            HealthComponent hpcomp = coll.gameObject.GetComponent<HealthComponent>();
             if (hpcomp != null)
             {
                 hpcomp.RecibeDamage(30);
+                break;
             }
         }
 
+        AudioManager.instance.PlaySound(attackSound);
         attacking = true;
         attackCooldownRoutine = StartCoroutine(AttackDelayRoutine());
     }
@@ -116,6 +124,31 @@ public class MeleeEnemy : AEnemy
     {
         yield return new WaitForSeconds(attackDelay + Random.Range(0f, 1f));
         attacking = false;
+    }
+
+    private void OnDrawGizmos()
+    {
+        if (debugActive)
+        {
+            //Detection
+            Gizmos.color = Color.blue;
+            Gizmos.DrawWireSphere(transform.position, detectionRange);
+            //Chase
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireSphere(transform.position, chaseRange);
+            //Attack
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(transform.position, attackRange);
+            Gizmos.color = Vector3.Distance(player.position, transform.position) < attackRange? Color.green : Color.red;
+            Gizmos.DrawLine(transform.position, player.position);
+
+            //ATTACK COLL
+            if (attacking)
+            {
+                Gizmos.color = Color.red;
+                Gizmos.DrawWireSphere(attackPivot.position, 0.5f);
+            }
+        }
     }
 }
 //Script original hecho por Diego Jiménez Cruzado, para el proyecto final de Inteligencia Artifical Avanzada

@@ -19,6 +19,7 @@ public abstract class AEnemy : MonoBehaviour
     [SerializeField] protected AudioClip deathSound;
 
     [Header("Debug")]
+    public bool debugActive = true;
     [SerializeField] protected float elapsedAttack = 0f;
     [SerializeField] protected bool attacking = false;
     [SerializeField] protected bool alive = true;
