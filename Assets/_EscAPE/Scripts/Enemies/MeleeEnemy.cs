@@ -58,7 +58,7 @@ public class MeleeEnemy : AEnemy
     {
         Debug.Log("Stalking");
 
-        transform.LookAt(player.position);
+        LookTowards(player.position);
         if (goal == null)
         {
             goal = tacticBehaviour.GetBestPoint(EnemyState.Stalking);
@@ -79,7 +79,7 @@ public class MeleeEnemy : AEnemy
     {
         Debug.Log("Chasing");
 
-        transform.LookAt(player.position);
+        LookTowards(player.position);
 
         agent.SetDestination(player.position);
         agent.speed = chaseSpeed;

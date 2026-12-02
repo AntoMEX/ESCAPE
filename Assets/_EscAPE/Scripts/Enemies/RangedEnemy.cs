@@ -22,7 +22,7 @@ public class RangedEnemy : AFuzzyEnemy
         if (attacking)
         {
             elapsedAttack += Time.deltaTime;
-            transform.LookAt(player.position);
+            LookTowards(player.position);
             if (elapsedAttack >= attackDelay)
             {
                 attackDelay = Random.Range(1f, 2.5f);
@@ -53,7 +53,7 @@ public class RangedEnemy : AFuzzyEnemy
     }
     public override void Stalk()
     {
-        transform.LookAt(player.position);
+        LookTowards(player.position);
         attacking = true;
 
         if (goal == null)

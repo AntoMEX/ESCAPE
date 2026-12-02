@@ -1250,7 +1250,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -1318,7 +1318,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -2112,6 +2112,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pistol
       objectReference: {fileID: 0}
+    - target: {fileID: 6250117361966472735, guid: ff1d2281d5c0f2747878388af547fabb, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9124200283577039425, guid: ff1d2281d5c0f2747878388af547fabb, type: 3}
       propertyPath: m_LocalPosition.x
       value: 5.993505
@@ -2274,7 +2278,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -2338,7 +2342,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -2608,7 +2612,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 75580117}
   detectionRange: 50
 --- !u!4 &75580117
@@ -2620,7 +2624,7 @@ Transform:
   m_GameObject: {fileID: 75580115}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 597.57, y: 325.0855, z: -314.71}
+  m_LocalPosition: {x: 598.1, y: 325.0855, z: -314.71}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3533,6 +3537,11 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: cc7b6741b67f5fa4fa0491a85f8a29ca, type: 3}
   m_PrefabInstance: {fileID: 101421335}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &103911889 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6080518213352723056, guid: d78d7e53b923625419657bfc871e32bb, type: 3}
+  m_PrefabInstance: {fileID: 7718956735766431412}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &104160488
 GameObject:
   m_ObjectHideFlags: 0
@@ -3580,7 +3589,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 104160489}
   detectionRange: 50
 --- !u!1 &104575156
@@ -3609,7 +3618,7 @@ Transform:
   m_GameObject: {fileID: 104575156}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.9, y: 1, z: -10.46}
+  m_LocalPosition: {x: 2.52, y: 1, z: -9.95}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3630,7 +3639,7 @@ MonoBehaviour:
   coverValue: 80
   aggroValue: 10
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 104575157}
   detectionRange: 50
 --- !u!1001 &108824946
@@ -8383,7 +8392,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 265383228}
   detectionRange: 50
 --- !u!4 &265383228
@@ -10549,7 +10558,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 332026502}
   detectionRange: 50
 --- !u!4 &332026502
@@ -11344,7 +11353,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -11412,7 +11421,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -14304,7 +14313,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -14368,7 +14377,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -14667,7 +14676,7 @@ Transform:
   m_GameObject: {fileID: 448455266}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 461.3, y: 146.3, z: -620.32}
+  m_LocalPosition: {x: 461.44, y: 146.3, z: -618.2}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14688,7 +14697,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 448455267}
   detectionRange: 50
 --- !u!1001 &449934935
@@ -14702,6 +14711,10 @@ PrefabInstance:
     - target: {fileID: 6813030245306143063, guid: 3582e1da18aed32449ee175811f5b247, type: 3}
       propertyPath: m_Name
       value: Shotgun
+      objectReference: {fileID: 0}
+    - target: {fileID: 6813030245306143063, guid: 3582e1da18aed32449ee175811f5b247, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8552324257727968521, guid: 3582e1da18aed32449ee175811f5b247, type: 3}
       propertyPath: m_LocalPosition.x
@@ -15172,7 +15185,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 470198006}
   detectionRange: 50
 --- !u!4 &470198006
@@ -17108,70 +17121,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2d6b31bbb0cc4d74f9eb0dcbe73380be, type: 3}
   m_PrefabInstance: {fileID: 514776268}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &516319907
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 516319909}
-  - component: {fileID: 516319908}
-  m_Layer: 0
-  m_Name: NavMesh
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &516319908
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 516319907}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7a5ac11cc976e418e8d13136b07e1f52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_SerializedVersion: 0
-  m_AgentTypeID: 0
-  m_CollectObjects: 0
-  m_Size: {x: 10, y: 10, z: 10}
-  m_Center: {x: 0, y: 2, z: 0}
-  m_LayerMask:
-    serializedVersion: 2
-    m_Bits: 4294967295
-  m_UseGeometry: 0
-  m_DefaultArea: 0
-  m_GenerateLinks: 0
-  m_IgnoreNavMeshAgent: 1
-  m_IgnoreNavMeshObstacle: 1
-  m_OverrideTileSize: 0
-  m_TileSize: 256
-  m_OverrideVoxelSize: 0
-  m_VoxelSize: 0.16666667
-  m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 5893c096e535c9745a0c8fdb518a9467, type: 2}
-  m_BuildHeightMesh: 0
---- !u!4 &516319909
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 516319907}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.0910391, y: 0.12843461, z: -0.6746372}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &517225212
 GameObject:
   m_ObjectHideFlags: 0
@@ -17501,7 +17450,7 @@ Transform:
   m_GameObject: {fileID: 524996305}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 24.17, y: 1, z: 6.96}
+  m_LocalPosition: {x: 22.87, y: 1, z: 6.21}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17522,7 +17471,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 524996306}
   detectionRange: 50
 --- !u!1001 &526931138
@@ -19991,6 +19940,56 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
+--- !u!1 &596135513
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 596135515}
+  - component: {fileID: 596135514}
+  m_Layer: 0
+  m_Name: Point (8)
+  m_TagString: Untagged
+  m_Icon: {fileID: 1206586993520771344, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &596135514
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596135513}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2bba78ab482de14bb2d81537ef76308, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  coverValue: 60
+  aggroValue: 60
+  visibleForPlayer: 0
+  player: {fileID: 103911889}
+  myTransform: {fileID: 596135515}
+  detectionRange: 50
+--- !u!4 &596135515
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 596135513}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 466.61, y: 146.3, z: -578.87}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 926713902}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &596710030
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -20387,7 +20386,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -20451,7 +20450,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -22814,7 +22813,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -22882,7 +22881,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -24650,7 +24649,7 @@ Transform:
   m_GameObject: {fileID: 748362122}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 477.87, y: 146.3, z: -620.12}
+  m_LocalPosition: {x: 476.26, y: 146.3, z: -619.81}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -24671,7 +24670,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 748362123}
   detectionRange: 50
 --- !u!4 &756086973 stripped
@@ -27248,7 +27247,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -27316,7 +27315,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -28028,7 +28027,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 856099901}
   detectionRange: 50
 --- !u!1001 &856656510
@@ -29535,7 +29534,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &926713902
 Transform:
   m_ObjectHideFlags: 0
@@ -29557,6 +29556,7 @@ Transform:
   - {fileID: 1659282708}
   - {fileID: 1784363001}
   - {fileID: 1177089133}
+  - {fileID: 596135515}
   m_Father: {fileID: 937953916}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &926713903
@@ -29580,6 +29580,7 @@ MonoBehaviour:
   - {fileID: 1659282709}
   - {fileID: 1784363002}
   - {fileID: 1177089134}
+  - {fileID: 596135514}
   bannedPoints: []
 --- !u!1001 &927996551
 PrefabInstance:
@@ -29791,7 +29792,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 934024215}
   detectionRange: 50
 --- !u!4 &934024215
@@ -29803,7 +29804,7 @@ Transform:
   m_GameObject: {fileID: 934024213}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 598.05, y: 325.0855, z: -302.06}
+  m_LocalPosition: {x: 598.57996, y: 325.0855, z: -302.06}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -30504,7 +30505,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 968183340}
   detectionRange: 50
 --- !u!4 &968183340
@@ -30516,7 +30517,7 @@ Transform:
   m_GameObject: {fileID: 968183338}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 601.46, y: 325.0855, z: -293.29}
+  m_LocalPosition: {x: 601.46, y: 325.0855, z: -292.38}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32433,7 +32434,7 @@ Transform:
   m_GameObject: {fileID: 1010921423}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 17.44, y: 1, z: 3.09}
+  m_LocalPosition: {x: 18.03, y: 1, z: 5.39}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -32454,7 +32455,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1010921424}
   detectionRange: 50
 --- !u!1 &1012178214 stripped
@@ -32749,7 +32750,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1027106210}
   detectionRange: 50
 --- !u!4 &1027106210
@@ -32761,7 +32762,7 @@ Transform:
   m_GameObject: {fileID: 1027106208}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 597.88, y: 325.0855, z: -306.6}
+  m_LocalPosition: {x: 598.41, y: 325.0855, z: -306.6}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33460,7 +33461,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 70
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1076711290}
   detectionRange: 50
 --- !u!1001 &1077147008
@@ -35062,7 +35063,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 70
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1143960477}
   detectionRange: 50
 --- !u!1001 &1145904465
@@ -36225,7 +36226,7 @@ Transform:
   m_GameObject: {fileID: 1172098712}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 12.77, y: 1, z: -10.88}
+  m_LocalPosition: {x: 12.35, y: 1, z: -9.85}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -36246,7 +36247,7 @@ MonoBehaviour:
   coverValue: 75
   aggroValue: 15
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1172098713}
   detectionRange: 50
 --- !u!1001 &1173757446
@@ -36682,7 +36683,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1177089133}
   detectionRange: 50
 --- !u!1001 &1178450434
@@ -38295,7 +38296,7 @@ Transform:
   m_GameObject: {fileID: 1213591489}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 461.79, y: 146.3, z: -596.99}
+  m_LocalPosition: {x: 461.79, y: 146.3, z: -598.17}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -38316,7 +38317,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1213591490}
   detectionRange: 50
 --- !u!1001 &1213914844
@@ -39034,7 +39035,7 @@ Transform:
   m_GameObject: {fileID: 1231026450}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 469.23, y: 146.3, z: -612.12}
+  m_LocalPosition: {x: 469.23, y: 146.3, z: -608.69}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -39055,7 +39056,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1231026451}
   detectionRange: 50
 --- !u!1001 &1231212155
@@ -39164,7 +39165,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1237803559}
   detectionRange: 50
 --- !u!4 &1237803559
@@ -39536,7 +39537,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1264387551}
   detectionRange: 50
 --- !u!4 &1264387551
@@ -41041,7 +41042,7 @@ Transform:
   m_GameObject: {fileID: 1311858062}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 33.06, y: 1, z: -3.4}
+  m_LocalPosition: {x: 34.32, y: 1, z: -2.71}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -41062,7 +41063,7 @@ MonoBehaviour:
   coverValue: 80
   aggroValue: 30
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1311858063}
   detectionRange: 50
 --- !u!1001 &1318627849
@@ -42239,7 +42240,7 @@ Transform:
   m_GameObject: {fileID: 1337999239}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 17.63, y: 1, z: -8.72}
+  m_LocalPosition: {x: 18.02, y: 1, z: -9.67}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -42260,7 +42261,7 @@ MonoBehaviour:
   coverValue: 20
   aggroValue: 70
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1337999240}
   detectionRange: 50
 --- !u!1 &1341023144
@@ -44375,7 +44376,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -44439,7 +44440,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -45200,7 +45201,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -45264,7 +45265,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -45685,7 +45686,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1454276717}
   detectionRange: 50
 --- !u!1001 &1457583335
@@ -46656,7 +46657,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -46719,12 +46720,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6777599133310361047, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -47671,7 +47672,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1523835017}
   detectionRange: 50
 --- !u!4 &1523835017
@@ -47683,7 +47684,7 @@ Transform:
   m_GameObject: {fileID: 1523835015}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 597.77, y: 325.0855, z: -321.51}
+  m_LocalPosition: {x: 598.3, y: 325.0855, z: -321.51}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -50405,6 +50406,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Rifle
       objectReference: {fileID: 0}
+    - target: {fileID: 8529326394204221237, guid: a4b0740ef6dbf2d4eb2ef06d79fab7a6, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -51455,7 +51460,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1659282708}
   detectionRange: 50
 --- !u!1001 &1663299709
@@ -52060,7 +52065,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -52124,7 +52129,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -55345,7 +55350,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -55413,7 +55418,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -55940,7 +55945,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1784363001}
   detectionRange: 50
 --- !u!1001 &1787468558
@@ -56456,7 +56461,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -56520,7 +56525,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -60139,7 +60144,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1936052945}
   detectionRange: 50
 --- !u!1 &1939606543
@@ -61060,7 +61065,7 @@ Transform:
   m_GameObject: {fileID: 1953954373}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 49.33, y: 1, z: 2.96}
+  m_LocalPosition: {x: 51.95, y: 1, z: 3.75}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61081,7 +61086,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 70
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1953954374}
   detectionRange: 50
 --- !u!1001 &1954018780
@@ -61410,7 +61415,7 @@ Transform:
   m_GameObject: {fileID: 1957489019}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 39, y: 1, z: 3.33}
+  m_LocalPosition: {x: 36.48, y: 1, z: 2.68}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -61431,7 +61436,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 70
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 1957489020}
   detectionRange: 50
 --- !u!1001 &1958112468
@@ -63554,7 +63559,7 @@ MonoBehaviour:
   coverValue: 80
   aggroValue: 30
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 2026375239}
   detectionRange: 50
 --- !u!1 &2026382144
@@ -63658,7 +63663,7 @@ Transform:
   m_GameObject: {fileID: 2027458679}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 7.05, y: 1, z: 4.14}
+  m_LocalPosition: {x: 7.05, y: 1, z: 4.92}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -63679,7 +63684,7 @@ MonoBehaviour:
   coverValue: 10
   aggroValue: 80
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 2027458680}
   detectionRange: 50
 --- !u!1001 &2034605596
@@ -64681,7 +64686,7 @@ Transform:
   m_GameObject: {fileID: 2063787460}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 478.11, y: 146.3, z: -598.44}
+  m_LocalPosition: {x: 477.07, y: 146.3, z: -599.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -64702,7 +64707,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 2063787461}
   detectionRange: 50
 --- !u!1 &2064529225
@@ -65623,7 +65628,7 @@ MonoBehaviour:
   coverValue: 60
   aggroValue: 60
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 2082954995}
   detectionRange: 50
 --- !u!4 &2082954995
@@ -65635,7 +65640,7 @@ Transform:
   m_GameObject: {fileID: 2082954993}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 591.08, y: 325.0855, z: -292.74}
+  m_LocalPosition: {x: 591.08, y: 325.0855, z: -291.83}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -65810,7 +65815,7 @@ PrefabInstance:
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 1084803241571978537, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -65874,7 +65879,7 @@ PrefabInstance:
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 7239233715621264093, guid: 0d58503c4a89fe14ea42773f3f99f5ca, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -66539,7 +66544,7 @@ Transform:
   m_GameObject: {fileID: 2100327865}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 54.08, y: 1, z: -3.48}
+  m_LocalPosition: {x: 53.59, y: 1, z: -2.59}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -66560,7 +66565,7 @@ MonoBehaviour:
   coverValue: 80
   aggroValue: 30
   visibleForPlayer: 0
-  player: {fileID: 2120560114}
+  player: {fileID: 103911889}
   myTransform: {fileID: 2100327866}
   detectionRange: 50
 --- !u!1 &2100899453
@@ -66956,7 +66961,7 @@ PrefabInstance:
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 179709133912249862, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -67020,7 +67025,7 @@ PrefabInstance:
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: player
       value: 
-      objectReference: {fileID: 2120560114}
+      objectReference: {fileID: 103911889}
     - target: {fileID: 2992758596913625609, guid: 32704ec8a5c5035428e3d4e74b72d77f, type: 3}
       propertyPath: pointsBoard
       value: 
@@ -67373,11 +67378,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2118154148}
   m_Mesh: {fileID: 10209, guid: 0000000000000000e000000000000000, type: 0}
---- !u!4 &2120560114 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2141203562906448495, guid: d78d7e53b923625419657bfc871e32bb, type: 3}
-  m_PrefabInstance: {fileID: 7718956735766431412}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2125541156
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -70819,7 +70819,6 @@ SceneRoots:
   - {fileID: 1708408491}
   - {fileID: 13854288}
   - {fileID: 705376211}
-  - {fileID: 516319909}
   - {fileID: 48708141}
   - {fileID: 1603822280}
   - {fileID: 449934935}

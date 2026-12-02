@@ -44,5 +44,12 @@ public abstract class AEnemy : MonoBehaviour
     public abstract void Flee();
     public abstract void OnDeath();
     public abstract void OnRecibeDamage();
+
+    protected void LookTowards(Vector3 lookPos)
+    {
+        Vector3 lookDir = (lookPos - transform.position).normalized;
+        Quaternion lookRot = Quaternion.LookRotation(lookDir);
+        transform.rotation = Quaternion.Slerp(transform.rotation, lookRot, Time.deltaTime * 5f);
+    }
 }
 //Script original hecho por Diego Jiménez Cruzado, para el proyecto final de Inteligencia Artifical Avanzada
