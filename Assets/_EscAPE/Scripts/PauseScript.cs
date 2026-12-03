@@ -15,17 +15,17 @@ public class PauseScript : MonoBehaviour
     }
     private void Update()
     {
-        if (Keyboard.current.escapeKey.wasPressedThisFrame)
-        {
-            if (pauseMenu.activeSelf)
-            {
-                ResumeGame();
-            }
-            else
-            {
-                PauseGame();
-            }
-        }
+        //if ()
+        //{
+        //    if (pauseMenu.activeSelf)
+        //    {
+        //        ResumeGame();
+        //    }
+        //    else
+        //    {
+        //        PauseGame();
+        //    }
+        //}
         //XRInputButtonReader
     }
     public void PauseGame()

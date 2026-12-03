@@ -414,7 +414,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4742473837712756890, guid: 8cee56af1914f834e83355990f776e18, type: 3}
       propertyPath: m_LODs.Array.data[0].screenRelativeHeight
-      value: 0.07859483
+      value: 0.029245721
+      objectReference: {fileID: 0}
+    - target: {fileID: 4742473837712756890, guid: 8cee56af1914f834e83355990f776e18, type: 3}
+      propertyPath: m_LODs.Array.data[1].screenRelativeHeight
+      value: 0.0069012297
       objectReference: {fileID: 0}
     - target: {fileID: 4894690297146080367, guid: 8cee56af1914f834e83355990f776e18, type: 3}
       propertyPath: m_Layer
