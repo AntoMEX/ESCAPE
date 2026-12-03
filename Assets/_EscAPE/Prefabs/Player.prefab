@@ -9692,6 +9692,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pauseMenu: {fileID: 672250482788609616}
   playerMovement: {fileID: 8723699996016980412}
+  pausa: {fileID: -8405962611841818570, guid: c348712bda248c246b8c49b3db54643f, type: 3}
 --- !u!1 &3303711170253175080
 GameObject:
   m_ObjectHideFlags: 0
