@@ -38,4 +38,10 @@ public class PauseScript : MonoBehaviour
         Time.timeScale = 0f;
         playerMovement.SetActive(false);
     }
+    public void SetPause(bool pause)
+    {
+        pauseMenu.SetActive(pause);
+        Time.timeScale = pause ? 0f : 1f;
+        playerMovement.SetActive(!pause);        
+    }
 }

@@ -49,7 +49,7 @@ public abstract class AEnemy : MonoBehaviour
     {
         Vector3 lookDir = (lookPos - transform.position).normalized;
         Quaternion lookRot = Quaternion.LookRotation(lookDir);
-        transform.rotation = Quaternion.Slerp(transform.rotation, lookRot, Time.deltaTime * 5f);
+        //transform.rotation = Quaternion.Slerp(transform.rotation, lookRot, Time.deltaTime * 5f);
     }
 
     public void UpdateAnimations()
