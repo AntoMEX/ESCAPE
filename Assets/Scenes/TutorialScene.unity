@@ -17504,6 +17504,18 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5938366429718966874, guid: ffeab9efe59e6464fb104c8e5954d6bb, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8b00c4def1de61b4baf13cf619e8fd53, type: 2}
+    - target: {fileID: 5938366429718966874, guid: ffeab9efe59e6464fb104c8e5954d6bb, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -5579529131402298032, guid: 8b00c4def1de61b4baf13cf619e8fd53, type: 2}
+    - target: {fileID: 5938366429718966874, guid: ffeab9efe59e6464fb104c8e5954d6bb, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6513096578183893828, guid: ffeab9efe59e6464fb104c8e5954d6bb, type: 3}
       propertyPath: m_Name
       value: HowToPlayTutorial
