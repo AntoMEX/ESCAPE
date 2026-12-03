@@ -1,12 +1,21 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
+using UnityEngine.Rendering;
+using UnityEngine.XR.Interaction.Toolkit.Inputs.Readers;
 
 public class PauseScript : MonoBehaviour
 {
     [SerializeField] GameObject pauseMenu;
     [SerializeField] GameObject playerMovement;
+
+    private void Start()
+    {
+        pauseMenu.SetActive(false);
+        playerMovement.SetActive(true);
+    }
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Keyboard.current.escapeKey.wasPressedThisFrame)
         {
             if (pauseMenu.activeSelf)
             {
@@ -17,6 +26,7 @@ public class PauseScript : MonoBehaviour
                 PauseGame();
             }
         }
+        //XRInputButtonReader
     }
     public void PauseGame()
     {

@@ -1692,7 +1692,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &8926514717391616257
 RectTransform:
   m_ObjectHideFlags: 0
@@ -18656,6 +18656,7 @@ MonoBehaviour:
   timeBetweenHeals: 0.5
   healAmount: 10
   hurtSound: {fileID: 0}
+  sceneHandler: {fileID: 0}
 --- !u!114 &772783406535413602
 MonoBehaviour:
   m_ObjectHideFlags: 0

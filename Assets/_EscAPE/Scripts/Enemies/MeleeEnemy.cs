@@ -23,6 +23,8 @@ public class MeleeEnemy : AEnemy
             Chase();
         else
             Stalk();
+
+        UpdateAnimations();
     }
     bool IsLowHealth()
     {
@@ -38,7 +40,6 @@ public class MeleeEnemy : AEnemy
     }
     public override void Patrol()
     {
-        Debug.Log("Patrolling");
         if (goal == null)
         {
             goal = pointsBoard.ProvideRandomPoint();
@@ -56,8 +57,6 @@ public class MeleeEnemy : AEnemy
     }
     public override void Stalk()
     {
-        Debug.Log("Stalking");
-
         LookTowards(player.position);
         if (goal == null)
         {
@@ -77,7 +76,6 @@ public class MeleeEnemy : AEnemy
     }
     public void Chase()
     {
-        Debug.Log("Chasing");
 
         LookTowards(player.position);
 
@@ -89,14 +87,13 @@ public class MeleeEnemy : AEnemy
     }
     public override void Attack()
     {
-        Debug.Log("Attacking");
-
         //cosas de atacar
-        Collider[] colls = Physics.OverlapSphere(attackPivot.position, 0.5f, LayerMask.NameToLayer("Player"));
+        Collider[] colls = Physics.OverlapSphere(transform.position, 1f, LayerMask.NameToLayer("Player"));
         foreach (Collider coll in colls) {
             HealthComponent hpcomp = coll.gameObject.GetComponent<HealthComponent>();
             if (hpcomp != null)
             {
+                Debug.Log("Player hit");
                 hpcomp.RecibeDamage(30);
                 break;
             }
@@ -145,8 +142,8 @@ public class MeleeEnemy : AEnemy
             //ATTACK COLL
             if (attacking)
             {
-                Gizmos.color = Color.red;
-                Gizmos.DrawWireSphere(attackPivot.position, 0.5f);
+                Gizmos.color = Color.cyan;
+                Gizmos.DrawWireSphere(transform.position, 1f);
             }
         }
     }

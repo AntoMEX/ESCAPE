@@ -13,6 +13,7 @@ public class PlayerHealthManager : HealthComponent
     [SerializeField] private int healAmount = 10;
     [SerializeField] AudioClip hurtSound;
     //[SerializeField] AudioClip veryHurtSound;
+    [SerializeField] private SceneHandler sceneHandler;
 
     bool healRutineActive = false;
     Coroutine healRutine;
@@ -77,4 +78,10 @@ public class PlayerHealthManager : HealthComponent
     {
         Debug.Log("Life at: " + CURHP.ToString());
     }
+
+    public void OpenLoseScene()
+    {
+        sceneHandler.ChangeToScene("GameLossScene");
+    }
+
 }

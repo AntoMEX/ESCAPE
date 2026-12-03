@@ -50,6 +50,8 @@ public class RangedEnemy : AFuzzyEnemy
         if (stalk > flee && stalk > patrol) Stalk();
         else if (flee > patrol) Flee();
         else Patrol();
+
+        UpdateAnimations();
     }
     public override void Stalk()
     {
