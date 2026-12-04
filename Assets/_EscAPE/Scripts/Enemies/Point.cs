@@ -16,6 +16,7 @@ public class Point : MonoBehaviour
     private void Start()
     {
         player = GameObject.FindGameObjectWithTag("Player").transform;
+        myTransform = transform;
     }
     private void Update()
     {

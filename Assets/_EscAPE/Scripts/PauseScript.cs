@@ -13,6 +13,7 @@ public class PauseScript : MonoBehaviour
     {
         pauseMenu.SetActive(false);
         playerMovement.SetActive(true);
+        Time.timeScale = 1f;
     }
     private void OnEnable()
     {

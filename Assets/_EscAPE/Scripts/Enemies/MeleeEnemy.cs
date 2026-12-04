@@ -13,7 +13,6 @@ public class MeleeEnemy : AEnemy
     [SerializeField] float lowHealthVal;
 
     private Coroutine attackCooldownRoutine;
-    [SerializeField] Transform attackPivot;
     [SerializeField] AudioClip attackSound;
     private void Update()
     {
@@ -40,6 +39,8 @@ public class MeleeEnemy : AEnemy
     }
     public override void Patrol()
     {
+        Debug.Log("Patrol");
+
         if (goal == null)
         {
             goal = pointsBoard.ProvideRandomPoint();
@@ -57,6 +58,8 @@ public class MeleeEnemy : AEnemy
     }
     public override void Stalk()
     {
+        Debug.Log("Stalking");
+
         LookTowards(player.position);
         if (goal == null)
         {
@@ -76,6 +79,7 @@ public class MeleeEnemy : AEnemy
     }
     public void Chase()
     {
+        Debug.Log("Chasing");
 
         LookTowards(player.position);
 
@@ -87,21 +91,25 @@ public class MeleeEnemy : AEnemy
     }
     public override void Attack()
     {
-        //cosas de atacar
-        Collider[] colls = Physics.OverlapSphere(transform.position, 1f, LayerMask.NameToLayer("Player"));
-        foreach (Collider coll in colls) {
-            HealthComponent hpcomp = coll.gameObject.GetComponent<HealthComponent>();
-            if (hpcomp != null)
-            {
-                Debug.Log("Player hit");
-                hpcomp.RecibeDamage(30);
-                break;
+        if(!attacking) {
+            Debug.Log("Attacking");
+            //cosas de atacar
+            Collider[] colls = Physics.OverlapSphere(transform.position, 1f);
+            foreach (Collider coll in colls) {
+                HealthComponent hpcomp = coll.gameObject.GetComponent<HealthComponent>();
+                if (hpcomp != null && coll.gameObject.CompareTag("Player"))
+                {
+                    Debug.Log("Player hit");
+                    hpcomp.RecibeDamage(30);
+                    break;
+                }
             }
-        }
 
-        AudioManager.instance.PlaySound(attackSound);
-        attacking = true;
-        attackCooldownRoutine = StartCoroutine(AttackDelayRoutine());
+            AudioManager.instance.PlaySound(attackSound);
+            attacking = true;
+            animator.SetBool("IsAttacking", attacking);
+            attackCooldownRoutine = StartCoroutine(AttackDelayRoutine());
+        }
     }
     public override void OnRecibeDamage()
     {
@@ -119,7 +127,7 @@ public class MeleeEnemy : AEnemy
 
     IEnumerator AttackDelayRoutine()
     {
-        yield return new WaitForSeconds(attackDelay + Random.Range(0f, 1f));
+        yield return new WaitForSeconds(attackDelay);
         attacking = false;
     }
 

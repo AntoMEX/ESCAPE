@@ -49,14 +49,12 @@ public abstract class AEnemy : MonoBehaviour
     {
         Vector3 lookDir = (lookPos - transform.position).normalized;
         Quaternion lookRot = Quaternion.LookRotation(lookDir);
-        //transform.rotation = Quaternion.Slerp(transform.rotation, lookRot, Time.deltaTime * 5f);
+        transform.rotation = Quaternion.Slerp(transform.rotation, lookRot, Time.deltaTime * 5f);
     }
 
     public void UpdateAnimations()
     {
         animator.SetFloat("Speed", agent.velocity.magnitude);
-        animator.SetBool("IsDead", !alive);
-        animator.SetBool("IsAttacking", attacking);
     }
 }
 //Script original hecho por Diego Jiménez Cruzado, para el proyecto final de Inteligencia Artifical Avanzada

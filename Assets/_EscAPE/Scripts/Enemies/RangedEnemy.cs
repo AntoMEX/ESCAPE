@@ -6,6 +6,7 @@ public class RangedEnemy : AFuzzyEnemy
     public float AttackRange;
     [SerializeField] protected Gun myGun;
     public float badAquracymultiplyer = 5f;
+    bool tryingToAttack = false;
     protected override void Start()
     {
         base.Start();
@@ -19,14 +20,17 @@ public class RangedEnemy : AFuzzyEnemy
 
     private void Update()
     {
-        if (attacking)
+        if (tryingToAttack)
         {
+            if(elapsedAttack == 0) attacking = false;
             elapsedAttack += Time.deltaTime;
             LookTowards(player.position);
             if (elapsedAttack >= attackDelay)
             {
                 attackDelay = Random.Range(1f, 2.5f);
                 elapsedAttack = 0f;
+                attacking = true;
+                animator.SetBool("IsAttacking", attacking);
                 Debug.Log("intento atacar");
                 Attack();
             }
@@ -56,7 +60,7 @@ public class RangedEnemy : AFuzzyEnemy
     public override void Stalk()
     {
         LookTowards(player.position);
-        attacking = true;
+        tryingToAttack = true;
 
         if (goal == null)
         {
@@ -76,7 +80,7 @@ public class RangedEnemy : AFuzzyEnemy
     }
     public override void Flee()
     {
-        attacking = false;
+        tryingToAttack = false;
         if (goal == null)
         {
             goal = tacticBehaviour.GetBestPoint(EnemyState.Fleeing);
@@ -94,15 +98,11 @@ public class RangedEnemy : AFuzzyEnemy
     }
     override public void Attack()
     {
-        Vector3 shootDir = player.position - transform.position;
-        shootDir.y *= Random.Range(-badAquracymultiplyer, badAquracymultiplyer);
-        shootDir.z *= Random.Range(-badAquracymultiplyer, badAquracymultiplyer);
-
         myGun.Shoot();
     }
     override public void Patrol()
     {
-        attacking = false;
+        tryingToAttack = false;
         if (goal == null)
         {
             goal = pointsBoard.ProvideRandomPoint();
