@@ -106,7 +106,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1060d9b9829bd934aaf7eb622ace3c41, type: 2}
     - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
       propertyPath: dmg
-      value: 12
+      value: 23
       objectReference: {fileID: 0}
     - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
       propertyPath: range
