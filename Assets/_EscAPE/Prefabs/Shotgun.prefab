@@ -139,6 +139,10 @@ PrefabInstance:
       value: 50
       objectReference: {fileID: 0}
     - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
+      propertyPath: ammo
+      value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2328202948400991649, guid: 9a4d832ccc9a2fa479987c862fe2e3f5, type: 3}
       propertyPath: range
       value: 10
       objectReference: {fileID: 0}
