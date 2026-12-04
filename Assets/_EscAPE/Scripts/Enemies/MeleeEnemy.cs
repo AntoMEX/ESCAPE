@@ -96,11 +96,10 @@ public class MeleeEnemy : AEnemy
             //cosas de atacar
             Collider[] colls = Physics.OverlapSphere(transform.position, 1f);
             foreach (Collider coll in colls) {
-                HealthComponent hpcomp = coll.gameObject.GetComponent<HealthComponent>();
-                if (hpcomp != null && coll.gameObject.CompareTag("Player"))
+                if (coll.gameObject.CompareTag("Player"))
                 {
+                    coll.gameObject.GetComponent<HealthComponent>().RecibeDamage(30);
                     Debug.Log("Player hit");
-                    hpcomp.RecibeDamage(30);
                     break;
                 }
             }
@@ -128,6 +127,7 @@ public class MeleeEnemy : AEnemy
     IEnumerator AttackDelayRoutine()
     {
         yield return new WaitForSeconds(attackDelay);
+        animator.SetBool("IsAttacking", false);
         attacking = false;
     }
 

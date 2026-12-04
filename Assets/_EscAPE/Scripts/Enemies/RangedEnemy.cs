@@ -22,7 +22,11 @@ public class RangedEnemy : AFuzzyEnemy
     {
         if (tryingToAttack)
         {
-            if(elapsedAttack == 0) attacking = false;
+            if (elapsedAttack == 0)
+            {
+                attacking = false;
+                animator.SetBool("IsAttacking", attacking);
+            }
             elapsedAttack += Time.deltaTime;
             LookTowards(player.position);
             if (elapsedAttack >= attackDelay)
