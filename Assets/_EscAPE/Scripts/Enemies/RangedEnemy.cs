@@ -135,6 +135,8 @@ public class RangedEnemy : AFuzzyEnemy
         myGun.transform.SetParent(null);
         myGun.GetComponent<Rigidbody>().useGravity = true;
         myGun.GetComponent<Rigidbody>().isKinematic = false;
+        myGun.GetComponent<Rigidbody>().detectCollisions = true;
+        myGun.GetComponent<Rigidbody>().interpolation = RigidbodyInterpolation.Interpolate;
         myGun.OnReleased();
         myGun = null;
         Object.Destroy(this.gameObject);

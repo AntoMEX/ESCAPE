@@ -27295,7 +27295,7 @@ MonoBehaviour:
   timeToStartHeal: 6
   timeBetweenHeals: 0.5
   healAmount: 10
-  hurtSound: {fileID: 0}
+  hurtSound: {fileID: 8300000, guid: addc98a18798fc14691496091f4ea3ec, type: 3}
   sceneHandler: {fileID: 0}
 --- !u!114 &91294964808897211
 MonoBehaviour:
@@ -27309,7 +27309,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51f6e2bde9cebf144b76516e610fd2aa, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerHealth: {fileID: 0}
+  playerHealth: {fileID: 6098127978863339477}
   lossFadeDuration: 0.4
   healFadeMultiplier: 8
   vignette: {fileID: 0}
